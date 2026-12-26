@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ashlinbinu/DSA-Java/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ashlinbinu/DSA-Java/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/ashlinbinu/DSA-Java/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/ashlinbinu/DSA-Java/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/ashlinbinu/DSA-Java/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ashlinbinu/DSA-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ashlinbinu/DSA-Java/tree/master/0628-maximum-product-of-three-numbers) |
@@ -861,4 +862,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/ashlinbinu/DSA-Java/tree/master/0146-lru-cache) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ashlinbinu/DSA-Java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
