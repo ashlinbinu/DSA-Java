@@ -315,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/ashlinbinu/DSA-Java/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ashlinbinu/DSA-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ashlinbinu/DSA-Java/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/ashlinbinu/DSA-Java/tree/master/0672-bulb-switcher-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/ashlinbinu/DSA-Java/tree/master/0976-largest-perimeter-triangle) |
 | [1013-fibonacci-number](https://github.com/ashlinbinu/DSA-Java/tree/master/1013-fibonacci-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ashlinbinu/DSA-Java/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/ashlinbinu/DSA-Java/tree/master/0338-counting-bits) |
 | [0461-hamming-distance](https://github.com/ashlinbinu/DSA-Java/tree/master/0461-hamming-distance) |
 | [0645-set-mismatch](https://github.com/ashlinbinu/DSA-Java/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/ashlinbinu/DSA-Java/tree/master/0672-bulb-switcher-ii) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/ashlinbinu/DSA-Java/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/ashlinbinu/DSA-Java/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ashlinbinu/DSA-Java/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -527,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/ashlinbinu/DSA-Java/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/ashlinbinu/DSA-Java/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/ashlinbinu/DSA-Java/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/ashlinbinu/DSA-Java/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/ashlinbinu/DSA-Java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/ashlinbinu/DSA-Java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ashlinbinu/DSA-Java/tree/master/0785-is-graph-bipartite) |
@@ -609,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ashlinbinu/DSA-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0463-island-perimeter](https://github.com/ashlinbinu/DSA-Java/tree/master/0463-island-perimeter) |
 | [0543-diameter-of-binary-tree](https://github.com/ashlinbinu/DSA-Java/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/ashlinbinu/DSA-Java/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/ashlinbinu/DSA-Java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/ashlinbinu/DSA-Java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ashlinbinu/DSA-Java/tree/master/0785-is-graph-bipartite) |
