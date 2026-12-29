@@ -536,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/ashlinbinu/DSA-Java/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/ashlinbinu/DSA-Java/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/ashlinbinu/DSA-Java/tree/master/0463-island-perimeter) |
+| [0547-number-of-provinces](https://github.com/ashlinbinu/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0672-bulb-switcher-ii](https://github.com/ashlinbinu/DSA-Java/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/ashlinbinu/DSA-Java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/ashlinbinu/DSA-Java/tree/master/0743-network-delay-time) |
@@ -552,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/ashlinbinu/DSA-Java/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/ashlinbinu/DSA-Java/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/ashlinbinu/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/ashlinbinu/DSA-Java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ashlinbinu/DSA-Java/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/ashlinbinu/DSA-Java/tree/master/0802-find-eventual-safe-states) |
@@ -619,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ashlinbinu/DSA-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0463-island-perimeter](https://github.com/ashlinbinu/DSA-Java/tree/master/0463-island-perimeter) |
 | [0543-diameter-of-binary-tree](https://github.com/ashlinbinu/DSA-Java/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/ashlinbinu/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0672-bulb-switcher-ii](https://github.com/ashlinbinu/DSA-Java/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/ashlinbinu/DSA-Java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/ashlinbinu/DSA-Java/tree/master/0743-network-delay-time) |
@@ -633,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/ashlinbinu/DSA-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/ashlinbinu/DSA-Java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/ashlinbinu/DSA-Java/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/ashlinbinu/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/ashlinbinu/DSA-Java/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/ashlinbinu/DSA-Java/tree/master/1020-number-of-enclaves) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ashlinbinu/DSA-Java/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
